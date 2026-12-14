@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>説明会・研修のお申込み</title>
+<meta property="og:title" content="説明会・研修のお申込み">
+<meta property="og:description" content="説明会・研修のお申込みはこちらから">
+<meta name="robots" content="noindex">
+<!-- 説明会・研修の申込画面（GAS・s.mk2project のデプロイ）へ移るだけの入口。?ev=（その回を開く）・?p=agent（代理店用）はそのまま引き継ぐ -->
+<script>
+  var DEST = 'https://script.google.com/macros/s/AKfycbyxqf7odRYbx762Qyge161IGpPKzbIFVvikG4J1LtjRCBgB144k3zaFun-6v4H4PGRm/exec';
+  location.replace(DEST + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbyxqf7odRYbx762Qyge161IGpPKzbIFVvikG4J1LtjRCBgB144k3zaFun-6v4H4PGRm/exec"></noscript>
+<style>
+  body { margin: 0; padding: 40px 16px; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; background: #f5f6fa; color: #1b2a4a; text-align: center; }
+  a { color: #1b3a8a; }
+</style>
+</head>
+<body>
+<p>お申込みページを開いています…</p>
+<p><a id="go" href="https://script.google.com/macros/s/AKfycbyxqf7odRYbx762Qyge161IGpPKzbIFVvikG4J1LtjRCBgB144k3zaFun-6v4H4PGRm/exec">開かないときはこちら</a></p>
+<script>document.getElementById('go').href = DEST + location.search + location.hash;</script>
+</body>
+</html>
